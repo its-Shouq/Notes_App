@@ -5,15 +5,12 @@ Users can sign up, log in, and manage their personal notes.
 
 -Database Schema using Supabase
 the database contain 1 table "Notes" with 5 column 
-1- id (primary key)
-2- created_at
-3- user_id
-4- title
-5- content 
 -Authentication
  • Supabase Email/Password authentication
  • Email confirmation disabled (for testing purposes)
  • RLS disabled
+ <img width="1366" height="587" alt="database" src="https://github.com/user-attachments/assets/32c7a554-cf60-4cdb-aa86-892c13ba784d" />
+
 
  -Screens 
  • Sign Up Page
